@@ -15,5 +15,13 @@
     "license": "ISC",
     "devDependencies": {
         "jest": "^30.0.5"
-    }
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/sucinabila2245-wq/node.js-PPL.git"
+    },
+    "bugs": {
+        "url": "https://github.com/sucinabila2245-wq/node.js-PPL/issues"
+    },
+    "homepage": "https://github.com/sucinabila2245-wq/node.js-PPL#readme"
 }
